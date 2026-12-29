@@ -59,7 +59,7 @@ I am a **Software Engineering Student** and a **U.S. Exchange Alumni (SUSI EE)**
 | [**City Brain Twin**](https://github.com/b5x0/city-brain-twin) | **A simulated smart city you can attack.** 42 signed sensors, a red-team API that makes them lie, and a hidden record of the truth. | Python, Kafka, MCP / 🏅 **Top 4**: TSYP 14 CS Challenge (team) |
 | [**Massar**](https://github.com/b5x0/rail-network-brain) | **Neuro-Symbolic RAC for Rail.** Industrial-grade SIL-4 collision avoidance system using Kinematic State Retrieval and Physics Veto engine. | Python, React, Qdrant |
 | [**StudySphere**](https://github.com/b5x0/StudySphere) | **AI-powered educational platform** with smart tutoring and interactive resources. | 🥇 **Gold Medal**: I-FEST & MOSTRATEC  |
-| [**El MatriX**](https://github.com/b5x0/ElMatrix) | **Anti-Scam Gamification.** Uses Google Gemini to generate culturally adaptive Tunisian scam scenarios for experiential learning. | Gemini AI, Unity, "El Moufatteche" Bot  | 🥇 **Gold Medal**: AINS
+| [**El MatriX**](https://github.com/b5x0/ElMatrix) | **Anti-Scam Gamification.** Uses Google Gemini to generate culturally adaptive Tunisian scam scenarios for experiential learning. | Gemini AI, Unity, "El Moufatteche" Bot / 🥇 **Gold Medal**: AINS |
 | **Omi Fadhila** | Gamified platform for Tunisian history & heritage. | 🥇 **First Place**: Shoufli Hal Bootcamp  |
 
 ---
